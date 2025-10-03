@@ -1,0 +1,58 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.container{
+    max-width: 1220px;
+    margin: 0 auto;
+}
+    body {
+      font-family: Arial, sans-serif;
+      background: #f7f7f7;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      padding: 40px;
+    }
+
+    table {
+      border-collapse: collapse;
+      width: 700px;
+      box-shadow: 0 0 10px rgba(0,0,0,0.15);
+    }
+
+    caption {
+      background: cyan;
+      font-size: 20px;
+      font-weight: bold;
+      padding: 10px;
+    }
+
+    th, td {
+      border: 1px solid #000;
+      padding: 10px;
+      text-align: center;
+    }
+
+    th {
+      background: yellow;
+      font-weight: bold;
+    }
+
+    td:nth-child(2) {
+      background: red;
+      color: white;
+      font-weight: bold;
+    }
+
+    td:nth-child(4) {
+      background: green;
+      color: white;
+      font-weight: bold;
+    }
+
+    tr:nth-child(even) td:nth-child(1),
+    tr:nth-child(even) td:nth-child(3) {
+      background: #f5f5f5;
+    }
